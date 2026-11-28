@@ -1,0 +1,6 @@
+{
+  "name": "Silent Motion Studio",
+  "description": "Mobile-first multitrack video, color grading, S-Sharpen, glass FX, and keyframe motion studio built with WebGL2, Web Audio API, Canvas, and IndexedDB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
